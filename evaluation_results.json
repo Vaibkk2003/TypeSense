@@ -1,0 +1,716 @@
+{
+  "model": "Unbabel/gec-t5_small",
+  "device": "cpu",
+  "device_name": "CPU",
+  "prompt_prefix": "gec: ",
+  "generation_parameters": {
+    "num_beams": 5,
+    "max_new_tokens": 128,
+    "warmup_calls_excluded": 1
+  },
+  "peak_process_ram_mib": 594.7,
+  "total_generation_seconds": 61.492,
+  "mean_generation_seconds": 0.615,
+  "rows": [
+    {
+      "category": "grammatical_errors",
+      "category_index": 1,
+      "original": "She don't know how to solve this problem.",
+      "output": "She doesn't know how to solve this problem.",
+      "generation_seconds": 0.3616575999185443
+    },
+    {
+      "category": "grammatical_errors",
+      "category_index": 2,
+      "original": "He go to college every day.",
+      "output": "He goes to college every day.",
+      "generation_seconds": 0.2378251999616623
+    },
+    {
+      "category": "grammatical_errors",
+      "category_index": 3,
+      "original": "I has completed my assignment.",
+      "output": "I have completed my assignment.",
+      "generation_seconds": 0.18204279989004135
+    },
+    {
+      "category": "grammatical_errors",
+      "category_index": 4,
+      "original": "They was playing cricket yesterday.",
+      "output": "They were playing cricket yesterday.",
+      "generation_seconds": 0.2050467999652028
+    },
+    {
+      "category": "grammatical_errors",
+      "category_index": 5,
+      "original": "She is good in mathematics.",
+      "output": "She is good at mathematics.",
+      "generation_seconds": 0.1969283998478204
+    },
+    {
+      "category": "grammatical_errors",
+      "category_index": 6,
+      "original": "The report have three important conclusion.",
+      "output": "The report has three important conclusions.",
+      "generation_seconds": 0.2489752999972552
+    },
+    {
+      "category": "grammatical_errors",
+      "category_index": 7,
+      "original": "We was waiting for the bus when it start raining.",
+      "output": "We were waiting for the bus when it started raining.",
+      "generation_seconds": 0.38585669989697635
+    },
+    {
+      "category": "grammatical_errors",
+      "category_index": 8,
+      "original": "My brother enjoy to read historical novels.",
+      "output": "My brother enjoys reading historical novels.",
+      "generation_seconds": 0.23675179993733764
+    },
+    {
+      "category": "grammatical_errors",
+      "category_index": 9,
+      "original": "There is many reasons to improve the design.",
+      "output": "There are many reasons to improve the design.",
+      "generation_seconds": 0.26369299995712936
+    },
+    {
+      "category": "grammatical_errors",
+      "category_index": 10,
+      "original": "Each of the components need to be tested before shipment.",
+      "output": "Each of the components needs to be tested before shipment.",
+      "generation_seconds": 0.3304620999842882
+    },
+    {
+      "category": "grammatical_errors",
+      "category_index": 11,
+      "original": "I look forward to meet your engineering team.",
+      "output": "I look forward to meeting your engineering team.",
+      "generation_seconds": 0.29116060002706945
+    },
+    {
+      "category": "grammatical_errors",
+      "category_index": 12,
+      "original": "The informations in this document are outdated.",
+      "output": "The information in this document is outdated.",
+      "generation_seconds": 0.25277039990760386
+    },
+    {
+      "category": "grammatical_errors",
+      "category_index": 13,
+      "original": "Neither the manager nor the technicians was available.",
+      "output": "Neither the manager nor the technicians were available.",
+      "generation_seconds": 0.3632303001359105
+    },
+    {
+      "category": "grammatical_errors",
+      "category_index": 14,
+      "original": "She explained me how the circuit works.",
+      "output": "She explained to me how the circuit works.",
+      "generation_seconds": 0.4810493001714349
+    },
+    {
+      "category": "grammatical_errors",
+      "category_index": 15,
+      "original": "This is the most easiest way to solve the issue.",
+      "output": "This is the easiest way to solve the issue.",
+      "generation_seconds": 0.5408067000098526
+    },
+    {
+      "category": "grammatical_errors",
+      "category_index": 16,
+      "original": "We discussed about the deployment plan yesterday.",
+      "output": "We discussed the deployment plan yesterday.",
+      "generation_seconds": 0.39515080000273883
+    },
+    {
+      "category": "grammatical_errors",
+      "category_index": 17,
+      "original": "He gave me an useful advice about the interview.",
+      "output": "He gave me useful advice about the interview.",
+      "generation_seconds": 0.4912857001181692
+    },
+    {
+      "category": "grammatical_errors",
+      "category_index": 18,
+      "original": "The device, which we ordered last week, have arrived.",
+      "output": "The device which we ordered last week has arrived.",
+      "generation_seconds": 0.5696470998227596
+    },
+    {
+      "category": "grammatical_errors",
+      "category_index": 19,
+      "original": "I didn't knew that the server was down.",
+      "output": "I didn't know that the server was down.",
+      "generation_seconds": 0.6223455001600087
+    },
+    {
+      "category": "grammatical_errors",
+      "category_index": 20,
+      "original": "Despite of the delay, the team finished the prototype.",
+      "output": "Despite the delay, the team finished the prototype.",
+      "generation_seconds": 0.5821984999347478
+    },
+    {
+      "category": "already_correct",
+      "category_index": 1,
+      "original": "The train leaves at 7:15 tomorrow morning.",
+      "output": "The train leaves at 7:15 tomorrow morning.",
+      "generation_seconds": 0.5347780000884086
+    },
+    {
+      "category": "already_correct",
+      "category_index": 2,
+      "original": "Both engineers reviewed the final design.",
+      "output": "Both engineers reviewed the final design.",
+      "generation_seconds": 0.39672660012729466
+    },
+    {
+      "category": "already_correct",
+      "category_index": 3,
+      "original": "I have never seen this error before.",
+      "output": "I have never seen this error before.",
+      "generation_seconds": 0.44020360009744763
+    },
+    {
+      "category": "already_correct",
+      "category_index": 4,
+      "original": "Please send the updated file when you have a chance.",
+      "output": "Please send the updated file when you have a chance.",
+      "generation_seconds": 0.6315784999169409
+    },
+    {
+      "category": "already_correct",
+      "category_index": 5,
+      "original": "The new sensor is smaller and more accurate than the old one.",
+      "output": "The new sensor is smaller and more accurate than the old one.",
+      "generation_seconds": 0.6664047001395375
+    },
+    {
+      "category": "already_correct",
+      "category_index": 6,
+      "original": "Although the test took longer than expected, it passed.",
+      "output": "Although the test took longer than expected, it passed.",
+      "generation_seconds": 0.5844640000723302
+    },
+    {
+      "category": "already_correct",
+      "category_index": 7,
+      "original": "We installed the update on all three machines.",
+      "output": "We installed the update on all three machines.",
+      "generation_seconds": 0.49636790016666055
+    },
+    {
+      "category": "already_correct",
+      "category_index": 8,
+      "original": "The instructions are clear, concise, and easy to follow.",
+      "output": "The instructions are clear, concise, and easy to follow.",
+      "generation_seconds": 0.5733868998941034
+    },
+    {
+      "category": "already_correct",
+      "category_index": 9,
+      "original": "My colleague and I will present the results on Friday.",
+      "output": "My colleague and I will present the results on Friday.",
+      "generation_seconds": 0.630412699887529
+    },
+    {
+      "category": "already_correct",
+      "category_index": 10,
+      "original": "If the temperature rises above the limit, the system shuts down.",
+      "output": "If the temperature rises above the limit, the system shuts down.",
+      "generation_seconds": 0.7799984000157565
+    },
+    {
+      "category": "already_correct",
+      "category_index": 11,
+      "original": "She has been working on the project since January.",
+      "output": "She has been working on the project since January.",
+      "generation_seconds": 0.5819278999697417
+    },
+    {
+      "category": "already_correct",
+      "category_index": 12,
+      "original": "The library supports both synchronous and asynchronous requests.",
+      "output": "The library supports both synchronous and asynchronous requests.",
+      "generation_seconds": 0.6276662999298424
+    },
+    {
+      "category": "already_correct",
+      "category_index": 13,
+      "original": "After checking the measurements twice, he submitted the report.",
+      "output": "After checking the measurements twice, he submitted the report.",
+      "generation_seconds": 0.6289871998596936
+    },
+    {
+      "category": "already_correct",
+      "category_index": 14,
+      "original": "These changes should reduce memory use without affecting accuracy.",
+      "output": "These changes should reduce memory use without affecting accuracy.",
+      "generation_seconds": 0.5298478999175131
+    },
+    {
+      "category": "already_correct",
+      "category_index": 15,
+      "original": "The technician replaced the damaged cable this afternoon.",
+      "output": "The technician replaced the damaged cable this afternoon.",
+      "generation_seconds": 0.4938217999879271
+    },
+    {
+      "category": "already_correct",
+      "category_index": 16,
+      "original": "We can either postpone the release or ship the current version.",
+      "output": "We can either postpone the release or ship the current version.",
+      "generation_seconds": 0.7323249001055956
+    },
+    {
+      "category": "already_correct",
+      "category_index": 17,
+      "original": "Every participant received a copy of the safety guidelines.",
+      "output": "Every participant received a copy of the safety guidelines.",
+      "generation_seconds": 0.5902223000302911
+    },
+    {
+      "category": "already_correct",
+      "category_index": 18,
+      "original": "The prototype works well under normal operating conditions.",
+      "output": "The prototype works well under normal operating conditions.",
+      "generation_seconds": 0.4964402001351118
+    },
+    {
+      "category": "already_correct",
+      "category_index": 19,
+      "original": "I would appreciate your feedback before the meeting.",
+      "output": "I would appreciate your feedback before the meeting.",
+      "generation_seconds": 0.45017369999550283
+    },
+    {
+      "category": "already_correct",
+      "category_index": 20,
+      "original": "No one on the review committee objected to the proposal.",
+      "output": "No one on the review committee objected to the proposal.",
+      "generation_seconds": 0.6331592998467386
+    },
+    {
+      "category": "punctuation_capitalization_errors",
+      "category_index": 1,
+      "original": "yesterday we tested the new battery it lasted for six hours",
+      "output": "Yesterday we tested the new battery. It lasted for six hours.",
+      "generation_seconds": 0.7155508000869304
+    },
+    {
+      "category": "punctuation_capitalization_errors",
+      "category_index": 2,
+      "original": "please review the attached report before monday",
+      "output": "Please review the attached report before Monday",
+      "generation_seconds": 0.4336157999932766
+    },
+    {
+      "category": "punctuation_capitalization_errors",
+      "category_index": 3,
+      "original": "the prototype works however the display is still too dim",
+      "output": "The prototype works, however, the display is still too dim.",
+      "generation_seconds": 0.6276039001531899
+    },
+    {
+      "category": "punctuation_capitalization_errors",
+      "category_index": 4,
+      "original": "when the alarm sounds leave the building immediately",
+      "output": "when the alarm sounds leave the building immediately",
+      "generation_seconds": 0.4366647999268025
+    },
+    {
+      "category": "punctuation_capitalization_errors",
+      "category_index": 5,
+      "original": "our team visited seattle portland and vancouver last summer",
+      "output": "Our team visited Seattle, Portugal and Vancouver last summer.",
+      "generation_seconds": 0.5378376001026481
+    },
+    {
+      "category": "punctuation_capitalization_errors",
+      "category_index": 6,
+      "original": "i spoke with dr chen about the revised schedule",
+      "output": "I spoke with Dr Chen about the revised schedule.",
+      "generation_seconds": 0.499044899828732
+    },
+    {
+      "category": "punctuation_capitalization_errors",
+      "category_index": 7,
+      "original": "the sensor failed twice, we replaced it this morning",
+      "output": "The sensor failed twice. We replaced it this morning.",
+      "generation_seconds": 0.5664554999675602
+    },
+    {
+      "category": "punctuation_capitalization_errors",
+      "category_index": 8,
+      "original": "after the update the app starts faster, and uses less memory",
+      "output": "After the update, the app starts faster, and uses less memory.",
+      "generation_seconds": 0.7365858000703156
+    },
+    {
+      "category": "punctuation_capitalization_errors",
+      "category_index": 9,
+      "original": "where did you save the calibration data",
+      "output": "Where did you save the calibration data?",
+      "generation_seconds": 0.4898849001619965
+    },
+    {
+      "category": "punctuation_capitalization_errors",
+      "category_index": 10,
+      "original": "the results were promising, nevertheless we need more trials",
+      "output": "The results were promising. Nevertheless we need more trials.",
+      "generation_seconds": 0.6344449000898749
+    },
+    {
+      "category": "punctuation_capitalization_errors",
+      "category_index": 11,
+      "original": "she asked whether the backup is ready",
+      "output": "She asked whether the backup was ready.",
+      "generation_seconds": 0.4417544000316411
+    },
+    {
+      "category": "punctuation_capitalization_errors",
+      "category_index": 12,
+      "original": "we need three items, a wrench, a meter, and spare fuses",
+      "output": "We need three items; a wrench, a meter, and spare fuses.",
+      "generation_seconds": 0.9449360999278724
+    },
+    {
+      "category": "punctuation_capitalization_errors",
+      "category_index": 13,
+      "original": "the server restarted at 2 am the logs show no outage",
+      "output": "The server restarted at 2 am. The logs show no outage.",
+      "generation_seconds": 0.8074823999777436
+    },
+    {
+      "category": "punctuation_capitalization_errors",
+      "category_index": 14,
+      "original": "my supervisor said the design is ready for review",
+      "output": "My supervisor said the design was ready for review.",
+      "generation_seconds": 0.4907678999006748
+    },
+    {
+      "category": "punctuation_capitalization_errors",
+      "category_index": 15,
+      "original": "before deployment check the permissions, verify the endpoint, and record the version",
+      "output": "before deployment check the permissions, verify the endpoint, and record the version",
+      "generation_seconds": 0.813243200071156
+    },
+    {
+      "category": "tense_subject_verb_agreement_errors",
+      "category_index": 1,
+      "original": "Yesterday, the system detects a fault and shut down.",
+      "output": "Yesterday, the system detected a fault and shut down.",
+      "generation_seconds": 0.6709118001163006
+    },
+    {
+      "category": "tense_subject_verb_agreement_errors",
+      "category_index": 2,
+      "original": "The sensors was reporting unstable values all morning.",
+      "output": "The sensors were reporting unstable values all morning.",
+      "generation_seconds": 0.4945699998643249
+    },
+    {
+      "category": "tense_subject_verb_agreement_errors",
+      "category_index": 3,
+      "original": "By the time we arrived, the technician already leaves.",
+      "output": "By the time we arrived, the technician had already left.",
+      "generation_seconds": 0.6287332000210881
+    },
+    {
+      "category": "tense_subject_verb_agreement_errors",
+      "category_index": 4,
+      "original": "If the motor overheated, the controller will stop it.",
+      "output": "If the motor overheated, the controller would stop it.",
+      "generation_seconds": 0.6720036999322474
+    },
+    {
+      "category": "tense_subject_verb_agreement_errors",
+      "category_index": 5,
+      "original": "Last year, our team builds a prototype and tests it in the lab.",
+      "output": "Last year, our team built a prototype and tested it in the lab.",
+      "generation_seconds": 0.7671537999995053
+    },
+    {
+      "category": "tense_subject_verb_agreement_errors",
+      "category_index": 6,
+      "original": "The list of required parts are included in the manual.",
+      "output": "The list of required parts is included in the manual.",
+      "generation_seconds": 0.5868182999547571
+    },
+    {
+      "category": "tense_subject_verb_agreement_errors",
+      "category_index": 7,
+      "original": "Neither the pumps nor the backup generator were operating yesterday.",
+      "output": "Neither the pumps nor the backup generator were operating yesterday.",
+      "generation_seconds": 0.5868611999321729
+    },
+    {
+      "category": "tense_subject_verb_agreement_errors",
+      "category_index": 8,
+      "original": "She has finish the analysis before the review began.",
+      "output": "She had finished the analysis before the review began.",
+      "generation_seconds": 0.49525299994274974
+    },
+    {
+      "category": "tense_subject_verb_agreement_errors",
+      "category_index": 9,
+      "original": "When I opened the dashboard, the service already recovers.",
+      "output": "When I opened the dashboard, the service already recovered.",
+      "generation_seconds": 0.5835843000095338
+    },
+    {
+      "category": "tense_subject_verb_agreement_errors",
+      "category_index": 10,
+      "original": "Each of the machines require a separate power supply.",
+      "output": "Each of the machines requires a separate power supply.",
+      "generation_seconds": 0.5439329000655562
+    },
+    {
+      "category": "tense_subject_verb_agreement_errors",
+      "category_index": 11,
+      "original": "The software update were installed last night.",
+      "output": "The software update was installed last night.",
+      "generation_seconds": 0.4013772001489997
+    },
+    {
+      "category": "tense_subject_verb_agreement_errors",
+      "category_index": 12,
+      "original": "At this time tomorrow, we tested the new control algorithm.",
+      "output": "At this time tomorrow, we tested the new control algorithm.",
+      "generation_seconds": 0.6333971999119967
+    },
+    {
+      "category": "tense_subject_verb_agreement_errors",
+      "category_index": 13,
+      "original": "The engineer who designed the brackets have joined the call.",
+      "output": "The engineer who designed the brackets had joined the call.",
+      "generation_seconds": 0.6321590999141335
+    },
+    {
+      "category": "tense_subject_verb_agreement_errors",
+      "category_index": 14,
+      "original": "Before the alarm sounded, the operators evacuate the room.",
+      "output": "Before the alarm sounded, the operators evacuated the room.",
+      "generation_seconds": 0.6758218999020755
+    },
+    {
+      "category": "tense_subject_verb_agreement_errors",
+      "category_index": 15,
+      "original": "A set of measurements were collected after the experiment ends.",
+      "output": "A set of measurements were collected after the experiment ended.",
+      "generation_seconds": 0.5451806001365185
+    },
+    {
+      "category": "informal_conversational",
+      "category_index": 1,
+      "original": "Hey, can you send me the link when you get a sec?",
+      "output": "Hey, can you send me the link when you get a sec?",
+      "generation_seconds": 0.7646721999626607
+    },
+    {
+      "category": "informal_conversational",
+      "category_index": 2,
+      "original": "I kinda think we should test it one more time.",
+      "output": "I kinda think we should test it one more time.",
+      "generation_seconds": 0.5853193998336792
+    },
+    {
+      "category": "informal_conversational",
+      "category_index": 3,
+      "original": "That fix worked great, thanks!",
+      "output": "That fix worked great, thanks!",
+      "generation_seconds": 0.35272120009176433
+    },
+    {
+      "category": "informal_conversational",
+      "category_index": 4,
+      "original": "We ran out of time, so let's pick this up tomorrow.",
+      "output": "We ran out of time, so let's pick this up tomorrow.",
+      "generation_seconds": 0.767333900090307
+    },
+    {
+      "category": "informal_conversational",
+      "category_index": 5,
+      "original": "The build's still running; I'll ping you when it's done.",
+      "output": "The build's still running; I'll ping you when it's done.",
+      "generation_seconds": 0.9550826998893172
+    },
+    {
+      "category": "informal_conversational",
+      "category_index": 6,
+      "original": "Could you take a quick look at this chart?",
+      "output": "Could you take a quick look at this chart?",
+      "generation_seconds": 0.582630000077188
+    },
+    {
+      "category": "informal_conversational",
+      "category_index": 7,
+      "original": "No worries, I can rerun the script after lunch.",
+      "output": "No worries, I can rerun the script after lunch.",
+      "generation_seconds": 0.6608804001007229
+    },
+    {
+      "category": "informal_conversational",
+      "category_index": 8,
+      "original": "This part is a bit confusing, but I think I got it.",
+      "output": "This part is a bit confusing, but I think I got it.",
+      "generation_seconds": 0.7615350999403745
+    },
+    {
+      "category": "informal_conversational",
+      "category_index": 9,
+      "original": "Yep, the new version is working on my laptop.",
+      "output": "Yep, the new version is working on my laptop.",
+      "generation_seconds": 0.628927200101316
+    },
+    {
+      "category": "informal_conversational",
+      "category_index": 10,
+      "original": "Let's keep the old config around just in case.",
+      "output": "Let's keep the old config around just in case.",
+      "generation_seconds": 0.6776590999215841
+    },
+    {
+      "category": "informal_conversational",
+      "category_index": 11,
+      "original": "I wasn't expecting the test to finish that fast.",
+      "output": "I wasn't expecting the test to finish that fast.",
+      "generation_seconds": 0.6254430999979377
+    },
+    {
+      "category": "informal_conversational",
+      "category_index": 12,
+      "original": "Can we move the check-in to later this afternoon?",
+      "output": "Can we move the check-in to later this afternoon?",
+      "generation_seconds": 0.6260333999525756
+    },
+    {
+      "category": "informal_conversational",
+      "category_index": 13,
+      "original": "The app froze again, so I had to restart it.",
+      "output": "The app froze again, so I had to restart it.",
+      "generation_seconds": 0.6783534998539835
+    },
+    {
+      "category": "informal_conversational",
+      "category_index": 14,
+      "original": "Honestly, this is a lot easier to use now.",
+      "output": "Honestly, this is a lot easier to use now.",
+      "generation_seconds": 0.6757423998787999
+    },
+    {
+      "category": "informal_conversational",
+      "category_index": 15,
+      "original": "I'll grab the logs and send them over in a minute.",
+      "output": "I'll grab the logs and send them over in a minute.",
+      "generation_seconds": 0.7686097000259906
+    },
+    {
+      "category": "technical_ai_programming_engineering",
+      "category_index": 1,
+      "original": "The transformer encoder maps each token to a contextual representation before self-attention is applied.",
+      "output": "The transformer encoder maps each token to a contextual representation before self-attention is applied.",
+      "generation_seconds": 0.9138026000000536
+    },
+    {
+      "category": "technical_ai_programming_engineering",
+      "category_index": 2,
+      "original": "We reduced inference latency by caching key and value tensors across decoding steps.",
+      "output": "We reduced inference latency by caching key and value tensors across decoding steps.",
+      "generation_seconds": 1.0893800999037921
+    },
+    {
+      "category": "technical_ai_programming_engineering",
+      "category_index": 3,
+      "original": "The training pipeline validates the schema, tokenizes each sample, and writes sharded records to object storage.",
+      "output": "The training pipeline validates the schema, tokenizes each sample, and writes sharded records to object storage.",
+      "generation_seconds": 1.235252299811691
+    },
+    {
+      "category": "technical_ai_programming_engineering",
+      "category_index": 4,
+      "original": "A race condition occurs when two workers update the same cache entry without synchronization.",
+      "output": "A race condition occurs when two workers update the same cache entry without synchronization.",
+      "generation_seconds": 0.8612007999327034
+    },
+    {
+      "category": "technical_ai_programming_engineering",
+      "category_index": 5,
+      "original": "The controller estimates angular velocity from gyroscope readings and corrects drift with a complementary filter.",
+      "output": "The controller estimates angular velocity from gyroscope readings and corrects drift with a complementary filter.",
+      "generation_seconds": 1.2697509001009166
+    },
+    {
+      "category": "technical_ai_programming_engineering",
+      "category_index": 6,
+      "original": "Quantization can lower memory bandwidth requirements, although calibration data may affect model accuracy.",
+      "output": "Quantization can lower memory bandwidth requirements, although calibration data may affect model accuracy.",
+      "generation_seconds": 0.8110636998899281
+    },
+    {
+      "category": "technical_ai_programming_engineering",
+      "category_index": 7,
+      "original": "The API returns a 429 status code when the client exceeds the configured request rate.",
+      "output": "The API returns a 429 status code when the client exceeds the configured request rate.",
+      "generation_seconds": 0.8964706000406295
+    },
+    {
+      "category": "technical_ai_programming_engineering",
+      "category_index": 8,
+      "original": "We measured end-to-end throughput at batch sizes of 1, 8, and 32 on the target CPU.",
+      "output": "We measured end-to-end throughput at batch sizes of 1,8, and 32 on the target CPU.",
+      "generation_seconds": 1.0354998998809606
+    },
+    {
+      "category": "technical_ai_programming_engineering",
+      "category_index": 9,
+      "original": "The gradient norm exceeded the threshold, so the optimizer clipped it before the parameter update.",
+      "output": "The gradient norm exceeded the threshold, so the optimizer clipped it before the parameter update.",
+      "generation_seconds": 0.9138487000018358
+    },
+    {
+      "category": "technical_ai_programming_engineering",
+      "category_index": 10,
+      "original": "A watchdog resets the embedded controller if the main loop fails to respond within 250 milliseconds.",
+      "output": "A watchdog resets the embedded controller if the main loop fails to respond within 250 milliseconds.",
+      "generation_seconds": 1.1007030999753624
+    },
+    {
+      "category": "technical_ai_programming_engineering",
+      "category_index": 11,
+      "original": "The database index improved lookup time but increased the storage footprint of the table.",
+      "output": "The database index improved lookup time but increased the storage footprint of the table.",
+      "generation_seconds": 0.778991499915719
+    },
+    {
+      "category": "technical_ai_programming_engineering",
+      "category_index": 12,
+      "original": "The robot follows a trajectory generated by a model predictive controller with a finite horizon.",
+      "output": "The robot follows a trajectory generated by a model predictive controller with a finite horizon.",
+      "generation_seconds": 1.000596099998802
+    },
+    {
+      "category": "technical_ai_programming_engineering",
+      "category_index": 13,
+      "original": "Our compiler performs constant folding before lowering the intermediate representation to machine code.",
+      "output": "Our compiler performs constant folding before lowering the intermediate representation to machine code.",
+      "generation_seconds": 0.7806532999966294
+    },
+    {
+      "category": "technical_ai_programming_engineering",
+      "category_index": 14,
+      "original": "The sensor interface uses a checksum to detect corrupted packets on the serial bus.",
+      "output": "The sensor interface uses a checksum to detect corrupted packets on the serial bus.",
+      "generation_seconds": 1.0023505999706686
+    },
+    {
+      "category": "technical_ai_programming_engineering",
+      "category_index": 15,
+      "original": "We isolated the regression to a change in the asynchronous retry logic.",
+      "output": "We isolated the regression to a change in the asynchronous retry logic.",
+      "generation_seconds": 0.8602974000386894
+    }
+  ]
+}

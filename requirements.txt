@@ -1,0 +1,8 @@
+torch
+transformers==4.57.6
+sentencepiece
+huggingface_hub
+psutil
+PySide6-Essentials
+pynput
+uiautomation

@@ -1,0 +1,9 @@
+# Local Python environment and transient runtime files
+.venv/
+__pycache__/
+*.py[cod]
+.typesense.pid
+
+# Hugging Face download metadata/cache; keep the actual model files tracked.
+models/**/.cache/
+
